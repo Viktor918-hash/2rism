@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2rism</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/liberis/autoComplete.js-10.2.10/dist/css/autoComplete.01.css">
+    <link rel="stylesheet" href="/css/custom-celet.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="/css/nav-icon.css">
+    <link rel="stylesheet" href="/css/mobile-nav.css">
+    <link rel="stylesheet" href="/css/media.css">
+    <link rel="icon" href="/img/logo/logo.svg" sizes="any" type="image/svg+xml">
+</head>
+
+<body>
+    <header class=" header">
+        <div class="container container--header">
+            <nav class="nav">
+                <a href="#!" class="logo">
+                    <img src="./img/logo/logo.svg" alt="2rism Logo">
+                </a>
+                <ul class="nav--list">
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link nav-list__link--active">home</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">hotels</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">restaurants</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">tours</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">destinations</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">activities</a>
+                    </li>
+                    <li class="nav-list__item">
+                        <a href="" class="nav-list__link">contact</a>
+                    </li>
+                </ul>
+                <div class="nav__user">
+                    <div class="user">
+                        <div class="user__content">
+                            <span class="user__greeting">Holla,</span>
+                            <span class="user__name">Ales Nesetril</span>
+                        </div>
+                        <div class="user__avater">
+                            <img class="user__avatar-img" src="./img/Girl.png" alt="User Avatar">
+                        </div>
+                    </div>
+                </div>
+                <button class="mobile-nav-btn">
+                    <div class="nav-icon">
+                    </div>
+                </button>
+            </nav>
+            <div class="header__content">
+                <h1 class="header__title">
+                    Discover the most engaging places
+                </h1>
+                <button class="button button--huge">
+                    <img src="/img/world.svg" alt="world icon" class="button__icon">
+                    Discover on 3D Globe</button>
+            </div>
+            <form action="" class="form">
+                <div class="form__input-wrapper form__input--location">
+                    <label for="location" class="form__label">Location</label>
+                    <input autocomplete="off" type="text" class="form__input" id="location"
+                        placeholder="Explore nearby destinations">
+                </div>
+
+                <div class="form__input-wrapper form__input--activity">
+                    <label for="activity" class="form__label">Activity</label>
+                    <select name="activity" id="activity" class="form__select">
+                        <option value="All Activities">All Activities</option>
+                        <option value="Culture">Culture</option>
+                        <option value="Sport">Sport</option>
+                        <option value="Extreem">Extreme</option>
+                    </select>
+                </div>
+
+                <div class="form__input-wrapper form__input--date">
+                    <label for="date" class="form__label">When</label>
+                    <input type="text" class="form__input" id="date" placeholder="Choose a Date">
+                </div>
+
+                <div class="form__input-wrapper form__input--guests">
+                    <label for="guests" class="form__label">Guests</label>
+                    <select name="guests" id="guests" class="form__select">
+                        <option value="1 Guest">1 Guest</option>
+                        <option value="2 Guests">2 Guests</option>
+                        <option value="3 Guests">3 Guests</option>
+                        <option value="4 Guests">4 Guests</option>
+                    </select>
+                </div>
+                <button class="button button__search">
+                    <img src="/img/search.svg" alt="search icon">
+                </button>
+
+            </form>
+        </div>
+    </header>
+    <div class="mobile-nav-fade"></div>
+    <div class="mobile-nav">
+        <ul class="mobile-nav__list">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">hotels</a></li>
+            <li><a href="#">restaurants</a></li>
+            <li><a href="#">tours</a></li>
+            <li><a href="#">destinations</a></li>
+            <li><a href="#">activities</a></li>
+            <li><a href="#">contact</a></li>
+        </ul>
+    </div>
+
+    <main class="main">
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="title">Popular Destinations</h2>
+                </div>
+                <div class="section__cards section__cards--popular">
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">Big Sur</h3>
+                        <a href="#califirnia" class="card__location">California, USA</a>
+                    </div>
+
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img-2.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">Prescott</h3>
+                        <a href="#califirnia" class="card__location">Arizona, USA</a>
+                    </div>
+
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img-3.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">Fort Mayers</h3>
+                        <a href="#califirnia" class="card__location">Florida, USA</a>
+                    </div>
+
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img-4.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">Tucson</h3>
+                        <a href="#califirnia" class="card__location">Arizona, USA</a>
+                    </div>
+
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img-5.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">St. Joseph</h3>
+                        <a href="#califirnia" class="card__location">Michigan, USA</a>
+                    </div>
+
+                    <div class="card">
+                        <a href="" class="card__link"></a>
+                        <img src="/img/popular/img-6.jpg" class="card__img" alt="mountain">
+                        <h3 class="card__title">Madrid</h3>
+                        <a href="#califirnia" class="card__location">Spain</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="title">Hotels and Restaurants</h2>
+                    <a href="#" class="button-more">View All
+                        <img src="/img/icons/Vector.svg" alt="arrow">
+                    </a>
+                </div>
+                <div class="section__cards section__cards--hotels">
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/hotels/Frame.jpg" class="card__img cart__img--hotels" alt="mountain">
+                        <h3 class="card__title card__title--hotels">Monastero Santa Rosa Hotel & Spa</h3>
+                        <div class="card__footer">
+                            <a href="#Saleno" class="card__location card__location--icon">Salerno, Italy</a>
+                            <div class="card__rating">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/hotels/Frame2.jpg" class="card__img cart__img--hotels" alt="mountain">
+                        <h3 class="card__title card__title--hotels">Grand Hotel Tremezzo</h3>
+                        <div class="card__footer">
+                            <a href="#Como" class="card__location card__location--icon">Lake Como, Italy</a>
+                            <div class="card__rating">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starnofull.svg" alt="star">
+                                <img src="/img/icons/starnofull.svg" alt="star">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/hotels/Frame3.jpg" class="card__img cart__img--hotels" alt="mountain">
+                        <h3 class="card__title card__title--hotels">The Oberoi Udaivilas, Udaipur</h3>
+                        <div class="card__footer">
+                            <a href="#Udaipur" class="card__location card__location--icon">Udaipur, India</a>
+                            <div class="card__rating">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starnofull.svg" alt="star">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/hotels/Frame4.jpg" class="card__img cart__img--hotels" alt="mountain">
+                        <h3 class="card__title card__title--hotels">AKA Beverly Hills</h3>
+                        <div class="card__footer">
+                            <a href="#Los Angeles" class="card__location card__location--icon">Los Angeles, United
+                                States</a>
+                            <div class="card__rating">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                                <img src="/img/icons/starfull.svg" alt="star">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="title">Travel Tips and Advice</h2>
+                    <a href="#" class="button-more">View All
+                        <img src="/img/icons/Vector.svg" alt="arrow">
+                    </a>
+                </div>
+                <div class="section__cards section__cards--2-in-row">
+                    <div class="card card--wide">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/Travel/img.jpg" class="card__img card__img--no-margin" alt="mountain">
+                        <div class="card__desc">
+                            <h3 class="card__title card__title--bid">East Village Ice Cream Crawl </h3>
+                            <p class="card__text">We will stop at five different world-class ice cream shops on this 1.5
+                                mile 1.5 hour tour.
+                                At each ice cream store we'll
+                                explore the story behind the business and see what makes the ice cream unique as you
+                                savor
+                                every…</p>
+                            <div class="card__footer card__footer--wide">
+                                <a href="#date" class="card__footer--link card__footer-link--date">Today</a>
+                                <a href="#autor" class="card__footer--link card__footer-link--author">Maria Philips</a>
+                                <a href="#coments" class="card__footer--link card__footer-link--coments">2</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card card--wide">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/Travel/img2.jpg" class="card__img card__img--no-margin" alt="mountain">
+                        <div class="card__desc">
+                            <h3 class="card__title card__title--bid">Brooklyn Bridge cinematic photo walk</h3>
+                            <p class="card__text">This experience takes place at the Brooklyn Bridge Park and Brooklyn
+                                Bridge, but I’m always open to capture clients at
+                                different locations upon request for an additional charge.</p>
+                            <div class="card__footer card__footer--wide">
+                                <a href="#date" class="card__footer--link card__footer-link--date">Today</a>
+                                <a href="#autor" class="card__footer--link card__footer-link--author">James Calzoni</a>
+                                <a href="#coments" class="card__footer--link card__footer-link--coments">17</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="title">Activities</h2>
+                    <a href="#" class="button-more">View All
+                        <img src="/img/icons/Vector.svg" alt="arrow">
+                    </a>
+                </div>
+                <div class="section__cards section__cards--hotels">
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/activities/img.jpg" class="card__img cart__img--activities" alt="mountain">
+                        <h3 class="card__title">Sailing</h3>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/activities/img2.jpg" class="card__img cart__img--activities" alt="mountain">
+                        <h3 class="card__title">Climbing</h3>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/activities/img3.jpg" class="card__img cart__img--activities" alt="mountain">
+                        <h3 class="card__title">Skiing</h3>
+                    </div>
+                    <div class="card ">
+                        <a href="#" class="card__link"></a>
+                        <img src="/img/activities/img4.jpg" class="card__img cart__img--activities" alt="mountain">
+                        <h3 class="card__title">Hiking</h3>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="about-us">
+                    <div class="about-us__desc">
+                        <h3 class="about-us__title">About Us</h3>
+                        <p class="about-us__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a
+                            sapien justo. Nulla facilisis tristique
+                            imperdiet. Nullam a placerat odio. Sed in ex augue. Aliquam porta consectetur lorem sit amet
+                            ultrices. Class aptent
+                            taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+                        <div class="about-us__btn">
+                            <a href="#" class="button-more">Read more</a>
+                        </div>
+                    </div>
+                    <img src="/img/aboutus/image 23.jpg" alt="people" class="about-us__img">
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer__row">
+                    <div class="footer__copyright">
+                        <img src="/img/logo/logodark.svg" alt="2rism" class="footer__logo">
+                        <p class="footer__text">We always make our customers happy by providing as many choises as
+                            possible</p>
+                        <ul class="footer__socials">
+                            <li class="footer__socials--item">
+                                <a href="#!" class="footer__socials--link">
+                                    <img src="/img/icons/fecebook.svg" alt="fasebook">
+                                </a>
+                            </li>
+                            <li class="footer__socials--item">
+                                <a href="#!" class="footer__socials--link">
+                                    <img src="/img/icons/twiter.svg" alt="twiter">
+                                </a>
+                            </li>
+                            <li class="footer__socials--item">
+                                <a href="#!" class="footer__socials--link">
+                                    <img src="/img/icons/instagram.svg" alt="instagram">
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__nav__wrapper">
+
+                        <div class="footer__nav">
+                            <h3 class="footer__nav-title">About</h3>
+                            <ul class="footer__nav-list">
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">About Us</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Features</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">News</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Menu</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer__nav">
+                            <h3 class="footer__nav-title">Company</h3>
+                            <ul class="footer__nav-list">
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Why 2rism</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Partner With Us</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">FAQ</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Blog</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="footer__nav">
+                            <h3 class="footer__nav-title">Support</h3>
+                            <ul class="footer__nav-list">
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Account</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Support Center</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Feedback</a>
+                                </li>
+                                <li class="footer__nav-item">
+                                    <a href="#!" class="footer__nav-link">Contact Us</a>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+                    <div class="footer__subscribe">
+                        <div class="footer__subcribe">
+                            <div class="footer__subcribe--title">
+                                Subscribe on our destination review newsletters
+                            </div>
+                            <form action="" class="subcribe">
+                                <div class="subcribe__input-wrapper">
+                                    <input type="email" class="input__subcribe" value="johndoe@gmail.com" required>
+                                    <label for="" class="subcribe__label">Your Email</label>
+                                </div>
+                                <div class="subscibe__btn-wrapper">
+                                    <button class="button buttin--subcribe">
+                                        <img src="/img/icons/right.svg" alt="#">
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tarekraafat/autocomplete.js@10.2.10/dist/autoComplete.min.js"></script>
+    <script src="/js/input.js"></script>
+    <script src="/liberis/custom-select-1.1.16/custom-select.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="/js/mobile-nav.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+
+</html>
